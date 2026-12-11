@@ -333,3 +333,8 @@ footer{padding:40px 0 32px;display:flex;justify-content:space-between;gap:16px;f
 #gtm .vis img.blur,#ecom .vis img.blur{object-fit:cover}
 #gtm .grid3 .vis{aspect-ratio:808/632}
 #gtm .grid3 .pull{padding:24px}#gtm .grid3 .pull q{font-size:clamp(18px,1.7vw,24px)}
+
+/* hero на весь екран, опис у два рядки */
+.hero{min-height:calc(100vh - 76px);min-height:calc(100svh - 76px);max-height:none}
+.hero p{max-width:none;text-wrap:balance}
+@media(min-width:901px){.hero p{width:min(760px,100%)}}
