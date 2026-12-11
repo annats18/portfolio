@@ -330,3 +330,6 @@ footer{padding:40px 0 32px;display:flex;justify-content:space-between;gap:16px;f
 .wk .vis{transition:border-radius .4s}
 .gal{border-top:0;padding-top:0}
 #work .sh{border-top:0}
+#gtm .vis img.blur,#ecom .vis img.blur{object-fit:cover}
+#gtm .grid3 .vis{aspect-ratio:808/632}
+#gtm .grid3 .pull{padding:24px}#gtm .grid3 .pull q{font-size:clamp(18px,1.7vw,24px)}
