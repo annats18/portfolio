@@ -37,4 +37,29 @@
     addEventListener('resize', upd);
     upd();
   }
+
+  // плавна поява блоків під час скролу
+  var rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!rm && 'IntersectionObserver' in window) {
+    var sel = '.hero>.mono,.hero>p,.sh,.wk,.pmc,.sv,.svl,.xp,.abl,.abr,.gal li,.gal>.mono,.contact,.ch3>*,.mock,.sec3 .hd,.sec3 .md>.res,.qc';
+    var els = [].slice.call(document.querySelectorAll(sel));
+    document.documentElement.classList.add('anim');
+    var io = new IntersectionObserver(function (en) {
+      en.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('in'); io.unobserve(e.target);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+    els.forEach(function (e) {
+      var sibs = [].filter.call(e.parentNode.children, function (c) { return c.matches(sel); });
+      e.style.transitionDelay = Math.min(sibs.indexOf(e), 5) * 70 + 'ms';
+      e.classList.add('rv'); io.observe(e);
+    });
+    var nm = document.querySelector('.name');
+    if (nm) {
+      nm.innerHTML = nm.textContent.split(' ').map(function (w, i) {
+        return '<span class="nw"><span style="animation-delay:' + (120 + i * 110) + 'ms">' + w + '</span></span>';
+      }).join(' ');
+    }
+  }
 })();

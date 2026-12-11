@@ -294,3 +294,39 @@ footer{padding:40px 0 32px;display:flex;justify-content:space-between;gap:16px;f
 @media(max-width:900px){.pmc{min-height:0}.pmc h3{padding-top:28px}}
 @media(max-width:560px){.pmg{grid-template-columns:1fr}}
 .hero>.mono{background:var(--sky);color:#000;padding:9px 16px;border-radius:999px;margin-bottom:22px}
+
+/* Gallup top 5 у блоці «Про мене» */
+.gal{margin-top:36px;padding-top:24px;border-top:1px solid var(--line)}
+.gal ol{list-style:none;counter-reset:g;margin-top:14px}
+.gal li{counter-increment:g;display:grid;grid-template-columns:28px 132px 1fr;gap:8px;align-items:baseline;padding:12px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.45}
+.gal li:first-child{border-top:0}
+.gal li::before{content:"0" counter(g);font:400 11px/1 "JetBrains Mono",monospace;color:var(--grey)}
+.gal li b{font-weight:500;font-size:17px;letter-spacing:-.01em}
+.gal li span{color:var(--grey)}
+@media(max-width:560px){.gal li{grid-template-columns:28px 1fr}.gal li span{grid-column:2}}
+
+/* Gallup — окремий рядок під описом і фото */
+.gal{margin-top:72px;padding-top:28px}
+.gal ol{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:20px}
+.gal li{display:flex;flex-direction:column;gap:10px;align-items:flex-start;padding:20px 0 0;border-top:1px solid var(--ink);font-size:14.5px}
+.gal li:first-child{border-top:1px solid var(--ink)}
+.gal li b{font-size:22px;letter-spacing:-.02em}
+@media(max-width:1000px){.gal ol{grid-template-columns:1fr}.gal li{border-top-color:var(--line);padding:16px 0 4px}.gal li:first-child{border-top-color:var(--line)}.gal{margin-top:48px}}
+
+/* продуктові навички: 3 в ряд */
+.pmg{grid-template-columns:repeat(3,1fr)}
+.pmc{min-height:230px}
+.pmc:nth-child(n){background:var(--milk)}
+.pmc:nth-child(3n+2){background:var(--pale)}
+.pmc:nth-child(9n+3),.pmc:nth-child(9n+4),.pmc:nth-child(9n+8){background:var(--pink)}
+@media(max-width:1000px){.pmg{grid-template-columns:1fr}.pmc{min-height:0}}
+
+/* плавна поява */
+.anim .rv{opacity:0;transform:translateY(22px);filter:blur(6px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),filter .9s cubic-bezier(.2,.7,.2,1)}
+.anim .rv.in{opacity:1;transform:none;filter:none}
+.nw{display:inline-block;overflow:hidden;vertical-align:top;padding:.06em 0 .02em;margin:-.06em 0 -.02em}
+.nw>span{display:inline-block;transform:translateY(105%);animation:nmup 1s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes nmup{to{transform:none}}
+.wk .vis{transition:border-radius .4s}
+.gal{border-top:0;padding-top:0}
+#work .sh{border-top:0}
