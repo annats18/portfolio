@@ -41,7 +41,7 @@
   // плавна поява блоків під час скролу
   var rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!rm && 'IntersectionObserver' in window) {
-    var sel = '.hero>.mono,.hero>p,.sh,.wk,.pmc,.sv,.svl,.xp,.abl,.abr,.gal li,.gal>.mono,.contact,.ch3>*,.mock,.sec3 .hd,.sec3 .md>.res,.qc';
+    var sel = '.abh,.hero>.mono,.hero>p,.sh,.wk,.pmc,.sv,.svl,.xp,.abl,.abr,.gal li,.gal>.mono,.contact,.ch3>*,.mock,.sec3 .hd,.sec3 .md>.res,.qc';
     var els = [].slice.call(document.querySelectorAll(sel));
     document.documentElement.classList.add('anim');
     var io = new IntersectionObserver(function (en) {

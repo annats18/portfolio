@@ -339,3 +339,12 @@ footer{padding:40px 0 32px;display:flex;justify-content:space-between;gap:16px;f
 .hero p{max-width:none;text-wrap:balance}
 @media(min-width:901px){.hero p{width:min(760px,100%)}}
 .nw{padding:.08em .06em .04em;margin:-.08em -.06em -.04em}
+
+/* «Про мене»: заголовок в один рядок над фото й текстом */
+.abh{border-top:1px solid var(--line);padding:28px 0 48px}
+.abh .mono{display:block;margin-bottom:18px}
+.abh h2{font-size:clamp(30px,5.2vw,72px);line-height:1;letter-spacing:-.035em}
+.about{border-top:0;padding-top:0;grid-template-columns:.8fr 1.2fr}
+.about .portrait{margin-top:0}
+@media(max-width:900px){.about{grid-template-columns:1fr}.abh{padding-bottom:32px}.abh h2{font-size:clamp(26px,7.4vw,44px)}}
+@media(min-width:901px){.hero p{width:min(840px,100%)}}
