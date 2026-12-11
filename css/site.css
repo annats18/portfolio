@@ -348,3 +348,4 @@ footer{padding:40px 0 32px;display:flex;justify-content:space-between;gap:16px;f
 .about .portrait{margin-top:0}
 @media(max-width:900px){.about{grid-template-columns:1fr}.abh{padding-bottom:32px}.abh h2{font-size:clamp(26px,7.4vw,44px)}}
 @media(min-width:901px){.hero p{width:min(840px,100%)}}
+.svl h2{white-space:nowrap;font-size:clamp(40px,5.2vw,72px);line-height:1;letter-spacing:-.035em}
