@@ -338,3 +338,4 @@ footer{padding:40px 0 32px;display:flex;justify-content:space-between;gap:16px;f
 .hero{min-height:calc(100vh - 76px);min-height:calc(100svh - 76px);max-height:none}
 .hero p{max-width:none;text-wrap:balance}
 @media(min-width:901px){.hero p{width:min(760px,100%)}}
+.nw{padding:.08em .06em .04em;margin:-.08em -.06em -.04em}
